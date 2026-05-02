@@ -13,20 +13,25 @@ def draw(picture):
     img = picture.img
   except:
     img = picture
+    
   pygame.init()
 
-  DISPLAY=pygame.display.set_mode((640, 480))
-  DISPLAY.fill(BLUE)
-
   n = len(img)
+  ancho = len(img[0]) if n > 0 else 0
+
+  DISPLAY = pygame.display.set_mode((ancho, n))
+  DISPLAY.fill(WHITE) 
+
   for i in range(0, n):
     parseLine(DISPLAY, i, img[i])
 
+  # --- EL BUCLE DE CONTROL ---
   while True:
     for event in pygame.event.get():
-      if event.type==QUIT:
+      # Cuando se de el click
+      if event.type == QUIT:
         pygame.quit()
-        #sys.exit()
+        sys.exit() # Necesitas el import sys que ya tienes arriba
+      
+    # Actualiza el contenido de la pantalla
     pygame.display.update()
-
-
