@@ -51,7 +51,6 @@ LAB04-DAW/
 ├── requirements.txt
 ├── README.md
 └── src/
-    ├── pictures/          # Imágenes PNG de las piezas
     ├── colors.py          # Colores y mapa de caracteres
     ├── pieces.py          # Representación ASCII de las piezas
     ├── picture.py         # Clase Picture con todos los métodos
