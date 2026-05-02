@@ -53,9 +53,9 @@ board = {
     7: [pawnB,   pawnB,  pawnB,   pawnB,  N,      pawnB,   pawnB,   pawnB  ],
     6: [N,       N,      knightB, N,      N,      N,       N,       N      ],
     5: [N,       N,      N,       N,      pawnB,  N,       N,       N      ],
-    4: [N,       N,      N,       pawn,   pawn,   N,       N,       N      ],  # d4 y e4
+    4: [N,       N,      N,       pawn,   pawn,   N,       N,       N      ],  
     3: [N,       N,      N,       N,      N,      knight,  N,       N      ],
-    2: [pawn,    pawn,   pawn,    N,      N,      pawn,    pawn,    pawn   ],  # d2 y e2 vacíos
+    2: [pawn,    pawn,   pawn,    N,      N,      pawn,    pawn,    pawn   ],  
     1: [rock,    knight, bishop,  queen,  king,   bishop,  N,       rock   ],
 }
 
